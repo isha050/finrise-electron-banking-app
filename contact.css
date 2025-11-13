@@ -1,0 +1,96 @@
+/* Contact Us page CSS */
+
+/* Import styles from main CSS file */
+@import url('style1.css');
+
+/* Additional styles for Contact Us page */
+.office-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.office {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.office:hover {
+    transform: scale(1.05);
+}
+
+.office h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.office p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.office ul {
+    margin-bottom: 10px;
+}
+
+.office li {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+/* Additional styles for Contact Us page */
+
+/* Form styles */
+.message-form {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.message-form h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.message-form label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.message-form input,
+.message-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.message-form button {
+    background-color: #4caf50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.message-form button:hover {
+    background-color: #45a049;
+}
+
+.message-form textarea {
+    resize: vertical;
+}
+

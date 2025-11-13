@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now</title>
+    <link rel="stylesheet" href="apply.css">
+    <link rel="stylesheet" href="style1.css">
+    <script src="creditcard.js"></script>
+
+
+</head>
+
+<body>
+    <h1><b>FinRise</b></h1>
+    <div class="main">
+        <div class="navbar">
+            <div class="icon"></div>
+            <div class="menu">
+                <ul>
+                    <li><a href="home.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn">SERVICE</a>
+                        <div class="dropdown-content">
+                            <a href="Loans.html">Loans</a>
+                            <a href="CreditCards.html">Credit Cards</a>
+                            <a href="Deposits.html" >Deposits</a>
+                            <a href="Payment.html"target = "_blank">Payments</a>
+                        </div>
+                    </li>
+                    <li><a href="Contact.html">CONTACT</a></li>
+                    <li><a href="index.html">LOGIN</a></li>
+                    <a href="apply_now.html" class="apply-now-button">Apply Now</a>
+
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <h2>Apply Now</h2>
+        <form id="CCForm" onsubmit="return validateCC()">
+
+            
+            <br>
+            
+
+            <label for="product">Select the desired Product:</label><br>
+            <select id="product" name="cars">
+                <option value="Platinum Card">Platinum Credit Card</option>
+                <option value="Gold Card">Gold Credit Card</option>
+                <option value="Silver Card">Silver Credit Card</option>
+                <option value="Classic Card">Classic Credit Card</option>
+                <option value="Business Card">Business Credit Card</option>
+                <option value="Student Card">Student Credit Card</option>
+            </select>
+            
+            <br>
+            <br>
+
+            <label for="pan">PAN Number</label>
+            <input type="text" id="pan" name="pan" required><br><br>
+            
+            <label for="salary">Salary (in Lakhs per Annum)</label>
+            <input type="number" id="salary" name="salary" required><br><br>
+            
+            <label for="employer">Employer Name:</label>
+            <input type="text" id="employer" name="employer" required><br><br>
+            
+            <label for="nationality">Nationality</label>
+            <input type="text" id = "nationality" name = "nationality" required><br><br>
+
+
+            <h3>Consent</h3><br>
+            <p>I authorize prospective Credit Grantors/Lending/Leasing Companies to obtain personal and credit information about me from my employer and credit bureau, or credit reporting agency, any person who has or may have any financial dealing with me, or from any references I have provided. This information, as well as that provided by me in the application, will be referred to in connection with this lease and any other relationships we may establish from time to time. Any personal and credit information obtained may be disclosed from time to time to other lenders, credit bureaus or other credit reporting agencies.</p><br>
+            <label for="consent" style="color: red; display: inline-block;">I agree</label>
+<input type="checkbox" id="consent" name="consent" required style="display: inline-block;">
+
+            
+            <input type="submit" value="Submit" onclick="validateCC()">
+            <h4 style="text-align: end; color: red;">2/2         </h4>
+        </form>
+    </div>
+
+    <script src="creditcard.js"></script>
+</body>
+</html>

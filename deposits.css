@@ -1,0 +1,95 @@
+/* Deposits page CSS */
+
+/* Import styles from credit_cards.css */
+@import url('credit_cards.css');
+
+/* Additional styles for deposits page */
+body {
+    background: linear-gradient(to top, rgba(0,0,0,0.5) 50%), url(bg4.jpg);
+    background-position: bottom center;
+    background-size: cover;
+    height: auto;
+    min-height: 100vh;
+}
+
+.deposit-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.deposit {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+    overflow: hidden;
+}
+
+.deposit:hover {
+    transform: scale(1.05);
+}
+
+.deposit h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.deposit p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.deposit ul {
+    margin-bottom: 10px;
+}
+
+.deposit li {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+.marketing-section {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.marketing-image {
+    margin: 0 20px;
+}
+
+.marketing-image img {
+    width: 100%;
+    max-height: 300px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.marketing-image p {
+    margin-top: 10px;
+    text-align: center;
+    color: #333;
+}
+.apply-btn {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px; /* Add margin to separate button from text */
+    text-decoration: none; /* Remove default underline for anchor element */
+}
+
+.apply-btn:hover {
+    background-color: #45a049;
+}
+

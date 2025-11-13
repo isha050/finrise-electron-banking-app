@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Banking - FinRise</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5; 
+      color: #333;
+      width: 100%;
+      background: linear-gradient(to top, rgba(0,0,0,0.5) 50%), url(bg4.jpg);
+      background-position: bottom center;
+      background-size: cover;
+      height: 116vh;
+      background-repeat: no-repeat;
+      background-image: url(bg4.jpg);
+    }
+    .container {
+      width: 50%;
+      margin: 50px auto;
+      padding: 20px;
+      background-color: rgb(114, 112, 112);
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    }
+    h1 {
+      text-align: center;
+      color: #333; 
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .upiform {
+      margin-top: 20px;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    input[type="text"], input[type="email"], input[type="number"] {
+      width: calc(100% - 22px);
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+    .submit-button {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      background-color: #333;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .submit-button:hover {
+      background-color: #555; 
+    }
+    .logout-button {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  z-index: 10;
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Mobile Banking</h1>
+    <p>
+      Discover the unparalleled convenience of our Unified Payments Interface (UPI) service, designed to make your financial transactions faster, simpler, and more secure. UPI allows you to transfer funds instantly between bank accounts using a single mobile application, without the need for bank details. Whether you’re paying bills, shopping online, or sending money to friends and family, UPI provides a seamless and efficient experience with 24/7 accessibility and robust security features.Applying for UPI is quick and easy. To get started, fill the form below.
+    </p>
+    <form id="upiform" onsubmit="return validateupi()">
+      <div class="form-group">
+        <label for="accountNo">Account Number:</label>
+        <input type="number" id="accountNo" name="accountNo" required>
+      </div>
+      <div class="form-group">
+        <label for="mobileNo">Mobile Number:</label>
+        <input type="text" id="mobileNo" name="mobileNo" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email ID:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <button type="submit" class="submit-button" onclick="validateupi()">Apply</button>
+    </form>
+  </div>
+  <button class="logout-button" onclick="logout()">Logout</button>
+  <script src="mobile_banking.js">
+    
+  </script>
+</body>
+</html>

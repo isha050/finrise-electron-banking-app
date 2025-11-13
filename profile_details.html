@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Banking Website</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-image: url('bg4.jpg'); 
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .container {
+        display: flex;
+        justify-content: space-between;
+        width: 800px; 
+        background-color: #0e0d0d;
+        border-radius: 45px;
+        overflow: hidden;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    }
+    
+    .left-container, .right-container {
+        padding: 20px;
+    }
+    
+    .left-container {
+        flex-basis: 50%;
+        background-color: #626262;
+        color: #2b2828;
+    }
+    
+    .right-container {
+        flex-basis: 50%;
+        background-color: #fff;
+        margin-top: 26px;
+    }
+
+    .profile {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background-color: #ccc;
+        margin-right: 20px;
+        overflow: hidden;
+    }
+
+    .profile img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    h2 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    p {
+        margin-bottom: 5px;
+    }
+
+    .personal-details {
+        margin-top: 20px;
+    }
+    .logout-button {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  z-index: 10;
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="left-container">
+        <div class="profile">
+            <img src="1.png" alt="Profile Picture"> 
+        </div>
+        <h2>Diya Sharma</h2>
+        <h3>Bank Branch Details</h3>
+        <p>Branch City: <span id="branch-city">Coimbatore</span></p>
+        <p>Address: <span id="branch-address">FinRise Corporate House, Saravanampatti Fintech City, Coimbatore, India 641018</span></p>
+        <p>Phone No.: <span id="branch-phone">0422-2301114</span></p>
+        <p>IFSC Code: <span id="ifsc-code">FBIB000B567</span></p>
+        <p>MICR Code: <span id="micr-code">481019001</span></p>
+        <p>Email Id: <span id="bank-mail">coimbatore@finrise.com</span></p>
+    </div>
+    <div class="right-container">
+        <div class="personal-details">
+            <h2>Personal Details</h2>
+            <p>Name: <span id="account-name">Diya Sharma</span></p>
+            <p>Account No.: <span id="account-no">50105425681</span></p>
+            <p>Account Type: <span id="account-type">Current</span></p>
+            <p>PAN No.: <span id="pan-no">HRDFN2389N</span></p>
+            <p>CIF No.: <span id="cif-no">30162994323</span></p>
+            <p>Mobile No.: <span id="mobile-no">9085236752</span></p>
+            <p>DOB: <span id="dob">23-July-1997</span></p>
+            <p>Email ID: <span id="email">diyasharma38@gmail.com</span></p>
+            <p>Date of A/C opening: <span id="opening-date">14-Jan-2015</span></p>
+            <p>Address: <span id="address">53 Port Nagar, Primier Mills, Coimbatore 641032</span></p>
+        </div>
+    </div>
+</div>
+<button class="logout-button" onclick="logout()">Logout</button>
+<script>
+    function logout() {
+      window.location.href = "home.html"; 
+    }
+</script>
+</body>
+</html>

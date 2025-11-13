@@ -1,0 +1,310 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+
+.credit-cards-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.credit-card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.credit-card:hover {
+    transform: scale(1.05);
+}
+
+.card-image {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card-details {
+    margin-top: 15px;
+}
+
+.credit-card h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.credit-card p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.credit-card ul {
+    margin-bottom: 10px;
+}
+
+.credit-card li {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+.apply-btn {
+    display: inline-block;
+    background-color: #333;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.apply-btn:hover {
+    background-color: #555;
+}
+
+.marketing-section {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.marketing-image {
+    margin: 0 20px;
+}
+
+.marketing-image img {
+    width: 100%;
+    max-height: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.marketing-image p {
+    margin-top: 10px;
+    text-align: center;
+    color: #333;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+
+.credit-cards-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.credit-card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.credit-card:hover {
+    transform: scale(1.05);
+}
+
+.card-image {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card-details {
+    margin-top: 15px;
+}
+
+.credit-card h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.credit-card p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.credit-card ul {
+    margin-bottom: 10px;
+}
+
+.credit-card li {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+.apply-btn {
+    display: inline-block;
+    background-color: #333;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.apply-btn:hover {
+    background-color: #555;
+}
+
+.marketing-section {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.marketing-image {
+    margin: 0 20px;
+}
+
+.marketing-image img {
+    width: 100%;
+    max-height: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.marketing-image p {
+    margin-top: 10px;
+    text-align: center;
+    color: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.5) 50%), url(bg4.jpg);
+    background-position: bottom center;
+    background-size: cover;
+    height: 116vh;
+    background-repeat: no-repeat;
+    background-image: url(bg4.jpg);
+}
+
+.navbar {
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+
+.icon {
+    width: 200px;
+    float: left;
+    height: 70px;
+}
+
+.logo {
+    color: black;
+    font-size: 35px;
+    font-family: Arial;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+}
+
+.menu {
+    width: 400px;
+    float: left;
+    height: 70px;
+}
+
+ul {
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 0;
+}
+
+ul li {
+    list-style: none;
+    margin-left: 100px;
+    margin-top: 0px;
+    font-size: 17px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #0e0404;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+
+h1 {
+    margin-left: 25px;
+    margin-top: 3px;
+    font-size: 50px;
+}
+
+ul li a:hover {
+    color: #656262;
+}
+
+/* Dropdown styles */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.apply-now-button {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background-color: #4caf50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.apply-now-button:hover {
+    background-color: #45a049;
+}
+
